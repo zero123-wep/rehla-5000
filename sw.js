@@ -1,5 +1,5 @@
 /* service worker: التطبيق يفتح من غير نت، والكاش بيتحدث مع كل نشر.
-   mxvobxtw بيتبدل وقت البناء، فأي نشر جديد بيعمل كاش جديد ويمسح القديم. */
+   mxvoevfy بيتبدل وقت البناء، فأي نشر جديد بيعمل كاش جديد ويمسح القديم. */
 const VERSION = '__BUILD__'
 const CACHE = 'w5k-' + VERSION
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png']
