@@ -1,0 +1,26 @@
+{
+  "name": "رحلة الـ5000 كلمة",
+  "short_name": "5000 كلمة",
+  "description": "منصة يومية لتحويل كتاب أهم 5000 كلمة إلى تعلّم منظم: كلمات، قصة، تدريبات، مراجعة متباعدة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./?src=pwa",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f4f6f9",
+  "theme_color": "#10233f",
+  "categories": ["education"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "درس اليوم", "url": "./#/lesson", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] },
+    { "name": "مراجعة كلماتي", "url": "./#/review", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] }
+  ]
+}
