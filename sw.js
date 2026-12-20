@@ -1,6 +1,6 @@
 /* service worker: التطبيق يفتح من غير نت، والكاش بيتحدث مع كل نشر.
    رقم البناء بيتبدل وقت النشر، فأي نشر جديد بيعمل كاش جديد ويمسح القديم. */
-const VERSION = 'mxvoj4wf'
+const VERSION = 'mxvt9quh'
 const CACHE = 'w5k-' + VERSION
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png']
 
